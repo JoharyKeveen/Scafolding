@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Scafolding-main">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/postgres.jar!/" />
+      <root url="jar://$PROJECT_DIR$/app.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
